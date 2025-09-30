@@ -1,0 +1,14 @@
+Web Scraper Project
+Develop a web scraper to extract data from all NGO websites.
+The data should include:
+NGO Name
+Address
+Services Offered
+Contact Person Details
+Contact Number
+The extracted data should be compiled in an Excel file.
+
+
+
+prachi.choudhary@harshwal.com
+ 
